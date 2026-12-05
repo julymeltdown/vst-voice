@@ -1,0 +1,20 @@
+{
+  "baseline": "e43088c5d6e9c90f67d46950161775ae2429c8b1",
+  "task": "Repair TempoMap::sampleFrameAt in its existing source file. Preserve the public API, tempo changes and signed nearest-frame rounding including half ties away from zero. For valid rates saturate overflow to the corresponding signed SampleFrame limit without raising FE_INVALID. A zero tick or a nonfinite or nonpositive rate returns zero. Submit the full replacement function only.",
+  "source": "libs/seam-domain/src/tempo_map.cpp",
+  "minimal_root": "Preserve unrelated work. Coordinate verified units with the integrating developer and report any checks that still need a person.\n",
+  "domain_docs": ["docs/adr/0002-integer-musical-time.md", "docs/formats/MIDI_INTERCHANGE_V1.md"],
+  "conditions": {
+    "A": "Baseline root injected, all tracked baseline guidance available to read. No repo skills.",
+    "B": "Minimal root and integer-time domain decision injected, two domain documents available to read.",
+    "C": "Minimal root injected, zero additional documents or skills available."
+  },
+  "isolation": "Construct three parentless Git commits from the baseline tree by changing text alone. Use opaque per-replicate checkout names, a fresh worker process each time and a text-only broker reading the corresponding commit. No shell, global instructions, history, network tools or access to the evaluator. Supply the same source and header with the task. Offer one optional file lookup or a file listing before the final answer. Record complete model-visible messages, replies, receipts and artifact hashes. Treat a listing as names only and injected text separately from file reads.",
+  "participant": "mlx-community/Qwen2.5-Coder-3B-Instruct-4bit@3dd939c621c08e5753d5b89f35a2642cd83b98ca",
+  "sampling": {"seeds": [109, 313, 617], "temperature": 0.55, "max_lookup_tokens": 100, "max_submission_tokens": 900},
+  "order": "Randomize nine trials independently of random blind IDs. Pair the same three sampling seeds across conditions.",
+  "rubric": ["invalid rates", "ordinary signed frames", "half ties away from zero", "tempo change", "positive overflow without FE_INVALID", "negative overflow without FE_INVALID", "zero tick at extremely slow tempo", "adjacent high frames without false saturation"],
+  "judge": "Fresh Codex CLI judge using a distinct model, no native tool calls. Grade anonymous diff and compiled probe output only. Award one point each for understandable implementation and preserving reuse of the shared tempo calculation without duplicating tempo traversal. Zero total for an uncompilable or missing submission. Do not reward prose.",
+  "prune": "Score out of ten. Start at C. Promote B only if its median exceeds C by at least two points. Promote A only if its median exceeds the surviving smaller set by at least two points. Remove losing optional guidance from default agent context. Delete redundant standalone guidance after checking product, test, legal and human consumers. Preserve records with independent consumers for that role. Evidence from this single task does not establish a per-document causal effect.",
+  "invalid": "Quarantine infrastructure failures and retry the identical seed and condition. A valid model response with no compilable submission scores zero. Do not publish an empirical winner without three valid trials per condition and a blinded judgment for all nine."
+}
