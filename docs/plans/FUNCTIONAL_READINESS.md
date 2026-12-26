@@ -2,7 +2,7 @@
 
 **Living document.** It answers one question: *what still has to happen before Project SEAM functions for a person who sits down to sing a song with it?* A scheduled scan refreshes it every seven hours (see [§9](#9-how-this-page-is-maintained)). Each scan rewrites the current-state sections in place and replaces the previous entry in the [direction log](#10-direction-log). Gate states remain owned by [STATUS](../STATUS.md), and the order of milestone work by the [completion plan](2026-10-18-project-completion-plan.md). This page translates both into "can it function yet, and what is the next smallest step?"
 
-Last full scan: **2026-12-27 01:27 KST**, dedicated clone at `origin/master` `d2fd082f`, clean tree before scan. Only this page changed since `c8c71829`, so the launch check was skipped. Sections 1–8 retain earlier measurements.
+Last full scan: **2026-12-27 08:28 KST**, dedicated clone at `origin/master` `3db6951c`, clean tree before scan. Only this page changed since `d2fd082f`, so the launch check was skipped. Sections 1–8 retain earlier measurements.
 
 Integration check, 26 November, `a062db2e`. F0 and F1 meet their stated criteria. F2 is the first unmet step on a clean install. A CLI export with an empty voicebank directory failed before creating a master. Using the installed PJS engineering bank, the same score produced a 30-second WAV identical to the October reference. The owner can compare takes 1b and 2b today. The observation kit verified 95 files and the seven human steps are still unobserved. [Current gate counts and render digest](../STATUS.md) · [Audition guide](../reviews/PRODUCT_VOICE_AND_PLUGIN_REVIEW_2026-11-25.md)
 
@@ -141,4 +141,4 @@ Logs and each run's short summary go to `~/Library/Logs/ProjectSEAM/readiness-sc
 
 The latest scheduled scan is below. Earlier runs are available in the history of this file. The 26 November integration note at the top predates this scan.
 
-- **2026-12-27 01:27 KST, `d2fd082f` — no change.** Release build exit 0 (24 s), fast tier exit 0 (195/195 in 36.86 s), UA contract PASS (exit 0, 0/20 recorded), voicebank and G2–G5 blocked (exit 3 each, 12 categories with 52 errors and 2/7/24/25 blocked IDs respectively). With no listening verdict recorded, comparing 1b and 2b stays first.
+- **2026-12-27 08:28 KST, `3db6951c` — no change.** Release build exit 0 (24 s), fast tier exit 0 (195/195 in 36.62 s), UA contract PASS (exit 0, 0/20 recorded), voicebank and G2–G5 blocked (exit 3 each, 12 categories with 52 errors and 2/7/24/25 blocked IDs respectively). With no listening verdict recorded, comparing 1b and 2b stays first.
