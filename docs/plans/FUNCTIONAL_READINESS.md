@@ -2,7 +2,7 @@
 
 **Living document.** It answers one question: *what still has to happen before Project SEAM functions for a person who sits down to sing a song with it?* A scheduled scan refreshes it every seven hours (see [§9](#9-how-this-page-is-maintained)). Each scan rewrites the current-state sections in place and replaces the previous entry in the [direction log](#10-direction-log). Gate states remain owned by [STATUS](../STATUS.md), and the order of milestone work by the [completion plan](2026-10-18-project-completion-plan.md). This page translates both into "can it function yet, and what is the next smallest step?"
 
-Last full scan: **2027-01-01 01:39 KST**, dedicated clone at `origin/master` `86cca8ed`, clean tree before scan. Only this page changed since `1465c539`, so the launch check was skipped. Sections 1–8 retain earlier measurements.
+Last full scan: **2027-01-01 08:41 KST**, dedicated clone at `origin/master` `19b89cff`, clean tree before scan. Only this page changed since `86cca8ed`, so the launch check was skipped. Sections 1–8 retain earlier measurements.
 
 Integration check, 26 November, `a062db2e`. F0 and F1 meet their stated criteria. F2 is the first unmet step on a clean install. A CLI export with an empty voicebank directory failed before creating a master. Using the installed PJS engineering bank, the same score produced a 30-second WAV identical to the October reference. The owner can compare takes 1b and 2b today. The observation kit verified 95 files and the seven human steps are still unobserved. [Current gate counts and render digest](../STATUS.md) · [Audition guide](../reviews/PRODUCT_VOICE_AND_PLUGIN_REVIEW_2026-11-25.md)
 
@@ -141,4 +141,4 @@ Logs and each run's short summary go to `~/Library/Logs/ProjectSEAM/readiness-sc
 
 The latest scheduled scan is below. Earlier runs are available in the history of this file. The 26 November integration note at the top predates this scan.
 
-- **2027-01-01 01:39 KST, `86cca8ed` — no change.** Build exit 0 (24 s, 142 steps); fast tier exit 0 (195/195, 35.85 s); UA contract PASS exit 0; voicebank and G2–G5 blocked, exit 3 each (12 categories, 52 errors; 2/7/24/25 blocked IDs). Fetch exit 0; STATUS refresh pull exit 1 because HEAD is detached, with HEAD matching origin/master. Only this page changed since `1465c539`; launch skipped. Owner signals and ranking unchanged.
+- **2027-01-01 08:41 KST, `19b89cff` — no change.** Build exit 0 (24.37 s, 142 steps); fast tier exit 0 (195/195, 36.82 s); UA contract PASS exit 0; voicebank gate blocked exit 3 (12 categories, 52 errors); G2–G5 blocked exit 3 (2/7/24/25 blocked IDs). Fetch exit 0; STATUS refresh pull exit 1 on detached HEAD; only this page changed since `86cca8ed`, so launch was skipped; owner signals unchanged.
